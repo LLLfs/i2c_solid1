@@ -1,0 +1,15 @@
+../Core/Src/i2c_soft.c:4:6:I2C_DelayUs	2
+../Core/Src/i2c_soft.c:12:6:scl_high	1
+../Core/Src/i2c_soft.c:13:6:sda_high	1
+../Core/Src/i2c_soft.c:14:6:scl_low	1
+../Core/Src/i2c_soft.c:15:6:sda_low	1
+../Core/Src/i2c_soft.c:16:9:sda_read	1
+../Core/Src/i2c_soft.c:18:6:i2c_init	1
+../Core/Src/i2c_soft.c:25:6:i2c_start	1
+../Core/Src/i2c_soft.c:36:6:i2c_stop	1
+../Core/Src/i2c_soft.c:48:9:i2c_waitack	3
+../Core/Src/i2c_soft.c:70:6:i2c_sendack	2
+../Core/Src/i2c_soft.c:82:6:i2c_sendbyte	3
+../Core/Src/i2c_soft.c:98:9:i2c_receivebyte	3
+../Core/Src/i2c_soft.c:117:9:i2c_writebytes	5
+../Core/Src/i2c_soft.c:140:9:i2c_readbytes	5
